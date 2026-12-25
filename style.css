@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4e4ba;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+  font-size: 1.75rem;
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.amount {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.amount label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+form input,
+form select,
+form button {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+}
+
+form input {
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  height: 2.75rem;
+  padding: 0 0.75rem;
+  transition: border-color 0.2s ease;
+}
+
+form input:focus {
+  border-color: #af4d98;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dropdown p {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.4rem;
+}
+
+.dropdown i {
+  font-size: 1.25rem;
+  color: #4b5563;
+  margin-top: 1.4rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.dropdown i:hover {
+  color: #af4d98;
+  transform: scale(1.15);
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  width: 7.25rem;
+  padding: 0.25rem 0.4rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  background-color: #fafafa;
+}
+
+.select-container img {
+  width: 2rem;
+  height: auto;
+}
+
+.select-container select {
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: transparent;
+  cursor: pointer;
+}
+
+.msg {
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+  padding: 0.6rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+form button {
+  height: 3rem;
+  background-color: #af4d98;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #933d7e;
+}
